@@ -1,9 +1,9 @@
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
+
 ### Hydrodynamics
 
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
-
-This is a port of my JavaScript hydrodynamics solver to C++, 
-combined with my Tensor library so I can write every dimension case at once without using runtime-specified loop sizes, for the hopes of unrolling and template inlining for faster results 
+This is a port of my JavaScript hydrodynamics solver to C++,
+combined with my Tensor library so I can write every dimension case at once without using runtime-specified loop sizes, for the hopes of unrolling and template inlining for faster results
 
 It depends on:
 - GLApp
@@ -17,7 +17,7 @@ TO DO:
 - cut down on all those lookups? pointer offsetting, as ugly as it is
 - add arbitrary boundaries
 - mouse interaction?
-- configuration scripts, especially as I add different EOS's with new variables 
+- configuration scripts, especially as I add different EOS's with new variables
 
 Sources:
 - the "Hydrodynamics II" book found online here: [http://www.mpia-hd.mpg.de/homes/dullemon/lectures/hydrodynamicsII/](http://www.mpia-hd.mpg.de/homes/dullemon/lectures/hydrodynamicsII/)
